@@ -1,0 +1,69 @@
+{
+  "name": "dsh-prompt-rules",
+  "version": "0.4.0",
+  "private": true,
+  "author": "HuaiWang1",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HuaiWang1/dsh-prompt-rules.git"
+  },
+  "homepage": "https://github.com/HuaiWang1/dsh-prompt-rules#readme",
+  "bugs": "https://github.com/HuaiWang1/dsh-prompt-rules/issues",
+  "description": "DSH Prompt Rules（提示词规则）· 分组管理、工作区范围、预览与版本恢复。",
+  "type": "module",
+  "main": "./src/plugin-entry.js",
+  "exports": {
+    ".": "./src/plugin-entry.js",
+    "./host": "./src/host/plugin.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "files": [
+    "src/plugin-entry.js",
+    "src/errors.js",
+    "src/adaptation/adapter.js",
+    "src/adaptation/eligibility.js",
+    "src/host/plugin.js",
+    "src/host/modes.js",
+    "src/host/http.js",
+    "src/storage/dsh-domain.js",
+    "src/storage/diag-domain.js",
+    "src/storage/schema.js",
+    "src/product/library.js",
+    "src/product/model.js",
+    "src/rules/defaults.js",
+    "src/rules/digest.js",
+    "src/prompt/compose.js",
+    "docs/INSTALL.md",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "docs/COMPATIBILITY.md"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/dsh-storage-domain": "^0.3.0-rc.4 || ^0.4.0-rc.2",
+    "zod": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

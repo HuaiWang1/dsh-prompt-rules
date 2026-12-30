@@ -1,0 +1,8 @@
+# One independent Host row. It opens storage, runs the per-Agent structure-
+# verified prompt adapter, and (only where a Web server exists) exposes the
+# local authenticated settings API. The browser half is a separate dsh.client
+# export; no agent tool, model adapter or client-root replacement is added.
+- insert:
+    - id: dsh-prompt-rules
+      name: 'dsh-prompt-rules'
+      config: {}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "pluginVersion": "0.3.0",
+  "enabled": true,
+  "createdAt": 42,
+  "updatedAt": 42,
+  "base": {
+    "revision": 0,
+    "officialVersion": "2.0.0",
+    "updatedAt": 42,
+    "rules": []
+  },
+  "custom": {
+    "revision": 1,
+    "updatedAt": 42,
+    "rules": [
+      {
+        "id": "custom-user-0c71f8ad-84a4-4b90-b912-392ac509daa7",
+        "name": "Example",
+        "text": "One short paragraph.",
+        "appliesTo": "All relevant tasks",
+        "trigger": "",
+        "enabled": true,
+        "priority": 50,
+        "kind": "ordinary",
+        "order": 0,
+        "source": "custom",
+        "origin": "user",
+        "createdAt": 42,
+        "updatedAt": 42,
+        "ruleRevision": 1,
+        "digest": "e09a97383e22f4adc9e96f488dc40ec35cf14cba1b53f4a81f7b83d87d5c3c45"
+      }
+    ]
+  },
+  "officialVersions": {
+    "2.0.0": {
+      "version": "2.0.0",
+      "rules": [],
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "history": {
+    "base": [
+      {
+        "id": "base-r0",
+        "layer": "base",
+        "revision": 0,
+        "createdAt": 42,
+        "reason": "initial",
+        "pinned": false,
+        "label": null,
+        "rules": [],
+        "rulesSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "conflict": {
+          "status": "clear",
+          "codes": []
+        },
+        "officialVersion": "2.0.0"
+      }
+    ],
+    "custom": [
+      {
+        "id": "custom-r0",
+        "layer": "custom",
+        "revision": 0,
+        "createdAt": 42,
+        "reason": "initial",
+        "pinned": false,
+        "label": null,
+        "rules": [],
+        "rulesSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "conflict": {
+          "status": "clear",
+          "codes": []
+        }
+      },
+      {
+        "id": "custom-r1",
+        "layer": "custom",
+        "revision": 1,
+        "createdAt": 42,
+        "reason": "create-rule",
+        "pinned": false,
+        "label": null,
+        "rules": [
+          {
+            "id": "custom-user-0c71f8ad-84a4-4b90-b912-392ac509daa7",
+            "name": "Example",
+            "text": "One short paragraph.",
+            "appliesTo": "All relevant tasks",
+            "trigger": "",
+            "enabled": true,
+            "priority": 50,
+            "kind": "ordinary",
+            "order": 0,
+            "source": "custom",
+            "origin": "user",
+            "createdAt": 42,
+            "updatedAt": 42,
+            "ruleRevision": 1,
+            "digest": "e09a97383e22f4adc9e96f488dc40ec35cf14cba1b53f4a81f7b83d87d5c3c45"
+          }
+        ],
+        "rulesSha256": "7ce64ca8132d88d5abbb4d95c5ae0825f94c76fc0b58c34e01d8df42f07bedd5",
+        "conflict": {
+          "status": "clear",
+          "codes": []
+        }
+      }
+    ]
+  },
+  "migrations": [],
+  "migrationBackups": []
+}

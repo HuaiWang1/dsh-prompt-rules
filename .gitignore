@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.test-tmp/
+__pycache__/
+*.pyc
+.dsh/
+*.backup.json
+*.rule.json
+*.group.json
+*.tgz
+*.tgz.sha256
